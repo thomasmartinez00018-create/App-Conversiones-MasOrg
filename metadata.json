@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Registro de Cierres WhatsApp",
+  "description": "App interna minimalista para registrar cierres de ventas por WhatsApp, conectada a Google Sheets.",
+  "requestFramePermissions": []
+}
